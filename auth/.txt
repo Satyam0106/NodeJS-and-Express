@@ -1,0 +1,2 @@
+//MAIN CHIZ 
+connectionString URL = mongodb+srv://yt_auth_server:satyamcanthaveloveanymore@auth.hwtx8oe.mongodb.net/ 
